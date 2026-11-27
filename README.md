@@ -73,6 +73,9 @@
 
 - [Course Summary and Future Directions](./9_slides_summary_futuredirections/CourseSummaryReflection.html)
 - [Final Project Instruction](Assignments/Final3235.md)
+- [Final Evaluation Participation](https://bpir.uconn.edu/home/institutional-research/set/)
+
+
 
 ## Simulation Access
 
